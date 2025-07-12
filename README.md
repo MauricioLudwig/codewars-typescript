@@ -15,8 +15,8 @@
 |5|12|
 |6|43|
 |7|40|
-|8|33|
-|All|131|
+|8|34|
+|All|132|
 
 ```mermaid
 pie showData
@@ -26,7 +26,7 @@ pie showData
 	"Kyu 5": 12
 	"Kyu 6": 43
 	"Kyu 7": 40
-	"Kyu 8": 33
+	"Kyu 8": 34
 ```
 
 This is my monorepo housing my solutions for the katas presented at [Codewars](https://www.codewars.com/). Below follows a succinct summary of the motivation for said repository as well as the goal aspired in solving these problems.

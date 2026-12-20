@@ -1,14 +1,16 @@
 import { fibonacci } from './sequences';
 
-describe('test suites for sequences', () => {
-  test(`test suites for ${fibonacci.name}`, () => {
-    const fixtures: [number, number[]][] = [
-      [3, [0, 1, 1]],
-      [6, [0, 1, 1, 2, 3, 5]]
-    ];
+describe('fibonacci', () => {
+  const fixtures = [
+    { input: -1, expected: [] },
+    { input: 0, expected: [] },
+    { input: 1, expected: [0] },
+    { input: 2, expected: [0, 1] },
+    { input: 3, expected: [0, 1, 1] },
+    { input: 6, expected: [0, 1, 1, 2, 3, 5] }
+  ];
 
-    fixtures.forEach(([n1, n2]) => {
-      expect(fibonacci(n1)).toEqual(n2);
-    });
+  test.for(fixtures)('returns first $input numbers', ({ input, expected }) => {
+    expect(fibonacci(input)).toEqual(expected);
   });
 });

@@ -1,13 +1,18 @@
 import { generatePermutations } from './permutations';
 
-test('should correctly generate permutations', () => {
-  const fixtures: [string, string[]][] = [
-    ['12', ['12', '21']],
-    ['513', ['513', '531', '153', '135', '351', '315']],
-    ['111', ['111']]
+describe('generatePermutations', () => {
+  const fixtures = [
+    { input: '', expected: [''] },
+    { input: 'a', expected: ['a'] },
+    { input: '12', expected: ['12', '21'] },
+    { input: '513', expected: ['513', '531', '153', '135', '351', '315'] },
+    { input: '111', expected: ['111'] }
   ];
 
-  fixtures.forEach(([n1, n2]) => {
-    expect(generatePermutations(n1)).toEqual(n2);
-  });
+  test.for(fixtures)(
+    'generates permutations for "$input"',
+    ({ input, expected }) => {
+      expect(generatePermutations(input)).toEqual(expected);
+    }
+  );
 });

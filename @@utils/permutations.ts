@@ -1,15 +1,16 @@
 export const generatePermutations = (s: string): string[] => {
-  if (s.length === 1) {
+  if (s.length <= 1) {
     return [s];
   }
 
   const set = new Set<string>();
 
-  s.split('').forEach((_, i) => {
-    const copy = [...s.split('')];
-    const n = copy.splice(i, 1);
-    generatePermutations(copy.join('')).forEach((o) => set.add(n + o));
-  });
+  for (const [i, char] of [...s].entries()) {
+    const rest = s.slice(0, i) + s.slice(i + 1);
+    for (const perm of generatePermutations(rest)) {
+      set.add(char + perm);
+    }
+  }
 
   return Array.from(set);
 };

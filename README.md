@@ -43,6 +43,7 @@ npm run lint
 npm run format
 npm run format:check
 npm run check
+npm run new -- --kyu <1-8> --name "<kata name>"
 npm run update:readme
 ```
 

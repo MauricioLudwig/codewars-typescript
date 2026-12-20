@@ -4,7 +4,7 @@
   "private": true,
   "description": "TypeScript solutions and unit tests for Codewars katas",
   "engines": {
-    "node": ">=22.13.0"
+    "node": ">=26.0.0"
   },
   "scripts": {
     "test": "vitest run",

@@ -15,21 +15,17 @@ concurrency:
 
 jobs:
   verify:
-    name: Verify (Node ${{ matrix.node-version }})
+    name: Verify (Node 26.x)
     runs-on: ubuntu-latest
-
-    strategy:
-      matrix:
-        node-version: [22.x, 24.x]
 
     steps:
       - name: Checkout code
         uses: actions/checkout@v7
 
-      - name: Use Node.js ${{ matrix.node-version }}
+      - name: Use Node.js 26.x
         uses: actions/setup-node@v7
         with:
-          node-version: ${{ matrix.node-version }}
+          node-version: 26.x
           cache: 'npm'
 
       - name: Install dependencies

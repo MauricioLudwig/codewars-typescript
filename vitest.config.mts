@@ -8,7 +8,7 @@ export default defineConfig({
     include: ['**/*.test.ts'],
     coverage: {
       provider: 'v8',
-      include: ['*-kyu/**/*.ts', '@@utils/**/*.ts', 'scripts/**/*.ts'],
+      include: ['*-kyu/**/*.ts', 'utils/**/*.ts', 'scripts/**/*.ts'],
       exclude: ['**/*.test.ts', '**/*.data.ts']
     }
   }

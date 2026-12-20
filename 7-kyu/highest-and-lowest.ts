@@ -1,4 +1,4 @@
-import { assertIsDefined } from '../@@utils/assertions';
+import { assertIsDefined } from '../utils/assertions';
 
 export class Kata {
   static highAndLow(numbers: string): string {

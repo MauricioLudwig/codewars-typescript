@@ -1,4 +1,4 @@
-import { assertIsDefined } from '../@@utils/assertions';
+import { assertIsDefined } from '../utils/assertions';
 
 export function maxProduct(a: number[]): number {
   let max = 0;

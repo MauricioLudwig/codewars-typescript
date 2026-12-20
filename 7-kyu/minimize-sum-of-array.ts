@@ -1,4 +1,4 @@
-import { assertIsDefined } from '../@@utils/assertions';
+import { assertIsDefined } from '../utils/assertions';
 
 export const minSum = (arr: number[]): number => {
   arr.sort((a, b) => a - b);

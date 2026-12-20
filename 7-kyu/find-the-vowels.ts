@@ -1,4 +1,4 @@
-import { vowels } from '../@@utils/alphabet';
+import { vowels } from '../utils/alphabet';
 
 export const vowelIndices = (word: string): number[] =>
   word.split('').reduce((acc, curr, index) => {

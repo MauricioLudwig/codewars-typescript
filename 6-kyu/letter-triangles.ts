@@ -1,5 +1,5 @@
-import { alphabetArr } from '../@@utils/alphabet';
-import { assertIsDefined } from '../@@utils/assertions';
+import { alphabetArr } from '../utils/alphabet';
+import { assertIsDefined } from '../utils/assertions';
 
 export function triangle(row: string): string {
   let letters = row.split('');

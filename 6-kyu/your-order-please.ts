@@ -1,4 +1,4 @@
-import { assertIsDefined } from '../@@utils/assertions';
+import { assertIsDefined } from '../utils/assertions';
 
 export const order = (words: string): string => {
   if (words === '') {

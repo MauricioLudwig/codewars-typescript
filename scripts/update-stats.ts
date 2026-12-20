@@ -201,7 +201,11 @@ export const countKatasByKyu = async (
 
   try {
     const files = await readdir(directory);
-    return files.filter((file) => filePattern.test(file)).length;
+    const candidates = files.filter((file) => filePattern.test(file));
+    const contents = await Promise.all(
+      candidates.map((file) => readFile(join(directory, file), 'utf8'))
+    );
+    return contents.filter((content) => content.trim().length > 0).length;
   } catch (err) {
     if (isNodeError(err) && err.code === 'ENOENT') {
       return 0;

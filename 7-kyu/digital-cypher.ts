@@ -1,5 +1,5 @@
-import { alphabetMap } from '../@@utils/alphabet';
-import { assertIsDefined } from '../@@utils/assertions';
+import { alphabetMap } from '../utils/alphabet';
+import { assertIsDefined } from '../utils/assertions';
 
 export const encode = (str: string, n: number): number[] => {
   const alphabet = alphabetMap(1);

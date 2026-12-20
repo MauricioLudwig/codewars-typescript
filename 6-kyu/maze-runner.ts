@@ -1,4 +1,4 @@
-import { assertIsDefined } from '../@@utils/assertions';
+import { assertIsDefined } from '../utils/assertions';
 
 export const mazeRunner = (maze: number[][], directions: string[]): string => {
   let [y, x] = getStartingLocation(maze);

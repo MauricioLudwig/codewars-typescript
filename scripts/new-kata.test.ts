@@ -113,7 +113,9 @@ describe('new-kata', () => {
       );
 
       expect(solutionContent).toBe('');
-      expect(testContent).toBe("describe('', () => {});\n");
+      expect(testContent).toBe(
+        "describe('sample-kata', () => {\n  test.todo('should solve sample-kata');\n});\n"
+      );
     });
 
     test('refuses to overwrite existing kata files', async () => {

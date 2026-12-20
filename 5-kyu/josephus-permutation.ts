@@ -1,4 +1,4 @@
-import { assertIsDefined } from '../@@utils/assertions';
+import { assertIsDefined } from '../utils/assertions';
 
 export const josephus = <T>(items: T[], k: number): T[] => {
   const sequence = [...items];

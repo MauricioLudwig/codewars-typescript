@@ -59,7 +59,7 @@ describe('update-stats', () => {
       expect(await countKatasByKyu(1, tempDir)).toBe(0);
     });
 
-    test('countKatasByKyu counts only valid solution files', async () => {
+    test('countKatasByKyu counts only non-empty valid solution files', async () => {
       const dir = join(tempDir, '5-kyu');
       await mkdir(dir, { recursive: true });
       const files = [
@@ -71,8 +71,10 @@ describe('update-stats', () => {
         'x_y.ts'
       ];
       await Promise.all(
-        files.map((file) => writeFile(join(dir, file), '', 'utf8'))
+        files.map((file) => writeFile(join(dir, file), 'export {};\n', 'utf8'))
       );
+      await writeFile(join(dir, 'empty-scaffold.ts'), '', 'utf8');
+      await writeFile(join(dir, 'whitespace-only.ts'), '  \n\t ', 'utf8');
 
       expect(await countKatasByKyu(5, tempDir)).toBe(2);
     });
@@ -94,21 +96,29 @@ describe('update-stats', () => {
 
       await writeFile(
         join(tempDir, '3-kyu', 'defuse-the-bombs.ts'),
-        '',
+        'export {};\n',
         'utf8'
       );
       await writeFile(
         join(tempDir, '3-kyu', 'defuse-the-bombs.test.ts'),
-        '',
+        'export {};\n',
         'utf8'
       );
-      await writeFile(join(tempDir, '4-kyu', 'strings-mix.ts'), '', 'utf8');
+      await writeFile(
+        join(tempDir, '4-kyu', 'strings-mix.ts'),
+        'export {};\n',
+        'utf8'
+      );
       await writeFile(
         join(tempDir, '4-kyu', 'sum-of-intervals.ts'),
-        '',
+        'export {};\n',
         'utf8'
       );
-      await writeFile(join(tempDir, '7-kyu', 'mumbling.ts'), '', 'utf8');
+      await writeFile(
+        join(tempDir, '7-kyu', 'mumbling.ts'),
+        'export {};\n',
+        'utf8'
+      );
 
       const stats = await collectKataStats(tempDir);
 
@@ -135,8 +145,16 @@ describe('update-stats', () => {
     test('renderStatsSvg produces deterministic, safe dark and light SVGs', async () => {
       await mkdir(join(tempDir, '3-kyu'), { recursive: true });
       await mkdir(join(tempDir, '8-kyu'), { recursive: true });
-      await writeFile(join(tempDir, '3-kyu', 'hard-one.ts'), '', 'utf8');
-      await writeFile(join(tempDir, '8-kyu', 'easy-one.ts'), '', 'utf8');
+      await writeFile(
+        join(tempDir, '3-kyu', 'hard-one.ts'),
+        'export {};\n',
+        'utf8'
+      );
+      await writeFile(
+        join(tempDir, '8-kyu', 'easy-one.ts'),
+        'export {};\n',
+        'utf8'
+      );
 
       const stats = await collectKataStats(tempDir);
       const darkSvg = renderStatsSvg(stats, 'dark');
@@ -173,7 +191,11 @@ describe('update-stats', () => {
 
     test('syncStatsAssets writes assets and detects drift in check mode', async () => {
       await mkdir(join(tempDir, '6-kyu'), { recursive: true });
-      await writeFile(join(tempDir, '6-kyu', 'sample-kata.ts'), '', 'utf8');
+      await writeFile(
+        join(tempDir, '6-kyu', 'sample-kata.ts'),
+        'export {};\n',
+        'utf8'
+      );
 
       const initialCheck = await syncStatsAssets(tempDir, { check: true });
       expect(initialCheck.upToDate).toBe(false);
@@ -204,7 +226,11 @@ describe('update-stats', () => {
       expect(noopWrite.upToDate).toBe(true);
       expect(noopWrite.writtenFiles).toEqual([]);
 
-      await writeFile(join(tempDir, '6-kyu', 'second-kata.ts'), '', 'utf8');
+      await writeFile(
+        join(tempDir, '6-kyu', 'second-kata.ts'),
+        'export {};\n',
+        'utf8'
+      );
       const staleCheck = await syncStatsAssets(tempDir, { check: true });
       expect(staleCheck.upToDate).toBe(false);
       expect(staleCheck.staleFiles).toEqual([

@@ -1,4 +1,4 @@
-import { fibonacci } from '../@@utils/sequences';
+import { fibonacci } from '../utils/sequences';
 
 export class G964 {
   public static perimeter = (n: number): number =>

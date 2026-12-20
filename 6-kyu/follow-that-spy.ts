@@ -1,4 +1,4 @@
-import { assertIsDefined } from '../@@utils/assertions';
+import { assertIsDefined } from '../utils/assertions';
 
 export const findRoutes = (routes: string[][]): string => {
   const routesLs = routes.flat(1);

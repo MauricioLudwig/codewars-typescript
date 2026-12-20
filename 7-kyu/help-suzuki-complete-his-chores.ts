@@ -1,4 +1,4 @@
-import { assertIsDefined } from '../@@utils/assertions';
+import { assertIsDefined } from '../utils/assertions';
 
 export const choreAssignment = (chores: number[]): number[] => {
   const choresAsc = [...chores].sort((a, b) => a - b);

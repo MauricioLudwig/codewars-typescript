@@ -1,5 +1,5 @@
-import { alphabetArr } from '../@@utils/alphabet';
-import { assertIsDefined } from '../@@utils/assertions';
+import { alphabetArr } from '../utils/alphabet';
+import { assertIsDefined } from '../utils/assertions';
 
 export const findMissingLetter = (arr: string[]): string => {
   const arrLowerCase = arr.map((o) => o.toLowerCase());

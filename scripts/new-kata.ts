@@ -79,10 +79,14 @@ export const createKataFiles = async (
 
   await mkdir(dirPath, { recursive: true });
   await writeFile(fullSolutionPath, '', { encoding: 'utf8', flag: 'wx' });
-  await writeFile(fullTestPath, "describe('', () => {});\n", {
-    encoding: 'utf8',
-    flag: 'wx'
-  });
+  await writeFile(
+    fullTestPath,
+    `describe('${slug}', () => {\n  test.todo('should solve ${slug}');\n});\n`,
+    {
+      encoding: 'utf8',
+      flag: 'wx'
+    }
+  );
 
   return { solutionPath, testPath };
 };

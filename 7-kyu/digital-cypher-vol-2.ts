@@ -1,5 +1,5 @@
-import { alphabetArr } from '../@@utils/alphabet';
-import { assertIsDefined } from '../@@utils/assertions';
+import { alphabetArr } from '../utils/alphabet';
+import { assertIsDefined } from '../utils/assertions';
 
 export const decode = (code: number[], n: number): string => {
   const nArr = n.toString().split('').map(Number);

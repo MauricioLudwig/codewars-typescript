@@ -1,4 +1,4 @@
-import { assertIsDefined } from '../@@utils/assertions';
+import { assertIsDefined } from '../utils/assertions';
 import { josephus } from './josephus-permutation';
 
 export const josephusSurvivor = (n: number, k: number): number => {

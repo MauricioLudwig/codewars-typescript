@@ -1,4 +1,4 @@
-import { assertIsDefined } from '../@@utils/assertions';
+import { assertIsDefined } from '../utils/assertions';
 import { trafficLights } from './traffic-lights-multiple-cars';
 
 test('should output simulated steps', () => {

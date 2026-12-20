@@ -1,4 +1,4 @@
-import { assertIsDefined } from '../@@utils/assertions';
+import { assertIsDefined } from '../utils/assertions';
 
 export const contentWeight = (bottleWeight: number, scale: string): number => {
   const match = scale.match(/(\d+) times (larger|smaller)/);

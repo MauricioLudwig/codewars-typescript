@@ -1,4 +1,4 @@
-import { assertIsDefined } from '../@@utils/assertions';
+import { assertIsDefined } from '../utils/assertions';
 import { tunnels } from './snakes-and-ladders.data';
 
 export class SnakesLadders {

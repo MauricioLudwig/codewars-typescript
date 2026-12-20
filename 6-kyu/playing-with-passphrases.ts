@@ -1,4 +1,4 @@
-import { alphabet } from '../@@utils/alphabet';
+import { alphabet } from '../utils/alphabet';
 
 export function playPass(s: string, n: number): string {
   return s

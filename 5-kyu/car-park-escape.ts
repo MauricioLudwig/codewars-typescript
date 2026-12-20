@@ -1,4 +1,4 @@
-import { assertIsDefined } from '../@@utils/assertions';
+import { assertIsDefined } from '../utils/assertions';
 
 export const escape = (carpark: number[][]): string[] => {
   if (carpark.length === 1) {

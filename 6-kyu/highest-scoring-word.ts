@@ -1,4 +1,4 @@
-import { assertIsDefined } from '../@@utils/assertions';
+import { assertIsDefined } from '../utils/assertions';
 
 const alphabet = 'abcdefghijklmnopqrstuvwxyz'.split('');
 

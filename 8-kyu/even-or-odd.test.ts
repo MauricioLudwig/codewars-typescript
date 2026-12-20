@@ -7,7 +7,7 @@ test('should return either "Even" or "Odd" given the input', () => {
     [7, 'Odd'],
     [1, 'Odd'],
     [-4, 'Even'],
-    [-3, 'Odd'],
+    [-3, 'Odd']
   ];
 
   fixtures.forEach(([n1, n2]) => {

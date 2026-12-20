@@ -7,7 +7,7 @@ describe('test suites for reversed-words kata', () => {
       ["yoda doesn't speak like this", "this like speak doesn't yoda"],
       ['foobar', 'foobar'],
       ['kata editor', 'editor kata'],
-      ['row row row your boat', 'boat your row row row'],
+      ['row row row your boat', 'boat your row row row']
     ];
 
     fixtures.forEach(([n1, n2]) => {

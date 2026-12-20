@@ -1,5 +1,8 @@
-/* eslint-disable no-unused-vars */
-/* eslint-disable no-undef */
+/* eslint-disable @typescript-eslint/no-unused-vars */
+declare const Bomb: { diffuse: (code?: unknown) => void };
+declare global {
+  var BombKey: string;
+}
 
 // #1
 Bomb.diffuse(42);
@@ -12,17 +15,17 @@ Bomb.diffuse(42);
 Bomb.diffuse(42);
 
 // #3
-Bomb.diffuse(this.BombKey);
+Bomb.diffuse(globalThis.BombKey);
 
 // 4
-const diffuseTheBomb = () => true;
+const diffuseTheBomb = (): boolean => true;
 Bomb.diffuse();
 
 // #5
 Bomb.diffuse(3.14159);
 
 // #6
-let dt = new Date();
+const dt = new Date();
 dt.setFullYear(dt.getFullYear() - 4);
 Bomb.diffuse(dt);
 
@@ -33,19 +36,24 @@ const code = {
 Bomb.diffuse(Object.freeze(code));
 
 // #8
-function CustomNum(num) {
-  this.number = num;
+class CustomNum {
+  number: number;
+
+  constructor(num: number) {
+    this.number = num;
+  }
+
+  valueOf(): number {
+    this.number += 5;
+    return this.number;
+  }
 }
-CustomNum.prototype.valueOf = function () {
-  this.number += 5;
-  return this.number;
-};
 const customNum = new CustomNum(4);
 Bomb.diffuse(customNum);
 
 // #9
 let hasRun = false;
-Math.random = function () {
+Math.random = function (): number {
   if (!hasRun) {
     hasRun = true;
     return 0.5;
@@ -55,10 +63,12 @@ Math.random = function () {
 Bomb.diffuse(42);
 
 // #10
-Array.prototype.valueOf = function () {
-  return this.reduce((acc, curr) => acc + curr, 0);
+Array.prototype.valueOf = function (this: unknown[]): number {
+  return (this as number[]).reduce((acc, curr) => acc + curr, 0);
 };
 Bomb.diffuse('eWVz');
 
 // console.log('Bomb', Bomb);
 // console.log('Bomb diffuse', Bomb.diffuse);
+
+export {};

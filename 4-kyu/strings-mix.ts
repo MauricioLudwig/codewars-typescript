@@ -80,8 +80,8 @@ export class G964 {
         continue;
       }
 
-      let k = '';
-      let v = 0;
+      let k: string;
+      let v: number;
 
       if (n1 > n2) {
         k = '1';

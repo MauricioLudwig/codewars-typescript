@@ -19,7 +19,7 @@ describe('test suites for find-the-vowels kata', () => {
 
   test('should return [2, 4, 7, 9, 12, 14, 16, 19, 21, 24, 25, 27, 29, 31, 32, 33]', () => {
     expect(vowelIndices('supercalifragilisticexpialidocious')).toEqual([
-      2, 4, 7, 9, 12, 14, 16, 19, 21, 24, 25, 27, 29, 31, 32, 33,
+      2, 4, 7, 9, 12, 14, 16, 19, 21, 24, 25, 27, 29, 31, 32, 33
     ]);
   });
 });

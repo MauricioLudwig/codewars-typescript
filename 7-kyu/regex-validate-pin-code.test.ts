@@ -12,7 +12,7 @@ describe('test suites for regex validate pin code', () => {
       ['1234567', false],
       ['-1234', false],
       ['1.234', false],
-      ['00000000', false],
+      ['00000000', false]
     ];
 
     fixtures.forEach(([n1, n2]) => {
@@ -23,7 +23,7 @@ describe('test suites for regex validate pin code', () => {
   test('should return False for pins which contain characters other than digits', () => {
     const fixtures: TFixture = [
       ['a234', false],
-      ['.234', false],
+      ['.234', false]
     ];
 
     fixtures.forEach(([n1, n2]) => {
@@ -40,7 +40,7 @@ describe('test suites for regex validate pin code', () => {
       ['098765', true],
       ['123456', true],
       ['000000', true],
-      ['090909', true],
+      ['090909', true]
     ];
 
     fixtures.forEach(([n1, n2]) => {

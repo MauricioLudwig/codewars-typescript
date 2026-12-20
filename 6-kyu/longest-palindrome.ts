@@ -1,5 +1,5 @@
-export function longestPalindrome(s) {
-  let arr = s.split('');
+export function longestPalindrome(s: string): number {
+  const arr = s.split('');
   let n = 0;
 
   for (let i = 0; i < arr.length; i++) {

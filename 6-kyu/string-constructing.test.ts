@@ -1,6 +1,6 @@
 import { stringConstructing } from './string-constructing';
 
-const fixtures = [
+const fixtures: [number, string, string][] = [
   [6, 'aba', 'abbaab'],
   [9, 'aba', 'abbabba'],
   [4, 'aba', 'abaa'],

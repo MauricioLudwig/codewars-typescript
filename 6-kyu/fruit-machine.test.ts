@@ -12,7 +12,7 @@ describe('test suites for fruit kata', () => {
       'Bar',
       'King',
       'Queen',
-      'Jack',
+      'Jack'
     ];
     const spin = [0, 0, 0];
 
@@ -30,7 +30,7 @@ describe('test suites for fruit kata', () => {
       'Bar',
       'King',
       'Queen',
-      'Jack',
+      'Jack'
     ];
     const reel2 = [
       'Bar',
@@ -42,7 +42,7 @@ describe('test suites for fruit kata', () => {
       'Cherry',
       'Jack',
       'Star',
-      'Shell',
+      'Shell'
     ];
     const reel3 = [
       'Bell',
@@ -54,7 +54,7 @@ describe('test suites for fruit kata', () => {
       'Shell',
       'Cherry',
       'Queen',
-      'Star',
+      'Star'
     ];
     const spin = [5, 4, 3];
 
@@ -72,7 +72,7 @@ describe('test suites for fruit kata', () => {
       'Star',
       'Shell',
       'Bell',
-      'Wild',
+      'Wild'
     ];
     const reel2 = [
       'Bell',
@@ -84,7 +84,7 @@ describe('test suites for fruit kata', () => {
       'Shell',
       'Wild',
       'Cherry',
-      'King',
+      'King'
     ];
     const reel3 = [
       'Wild',
@@ -96,7 +96,7 @@ describe('test suites for fruit kata', () => {
       'Shell',
       'Cherry',
       'Jack',
-      'Bell',
+      'Bell'
     ];
     const spin = [0, 0, 1];
 
@@ -114,7 +114,7 @@ describe('test suites for fruit kata', () => {
       'Queen',
       'Cherry',
       'Shell',
-      'Bar',
+      'Bar'
     ];
     const reel2 = [
       'Star',
@@ -126,7 +126,7 @@ describe('test suites for fruit kata', () => {
       'King',
       'Bell',
       'Cherry',
-      'Shell',
+      'Shell'
     ];
     const reel3 = [
       'King',
@@ -138,7 +138,7 @@ describe('test suites for fruit kata', () => {
       'Queen',
       'Bar',
       'Wild',
-      'Seven',
+      'Seven'
     ];
     const spin = [0, 5, 0];
 

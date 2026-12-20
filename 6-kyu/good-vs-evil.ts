@@ -1,15 +1,15 @@
 const goodStats = [1, 2, 3, 3, 4, 10];
 const evilStats = [1, 2, 2, 2, 3, 5, 10];
 
-const toNumArr = (str) => str.split(' ').map(Number);
+const toNumArr = (str: string): number[] => str.split(' ').map(Number);
 
-export function goodVsEvil(good, evil) {
+export function goodVsEvil(good: string, evil: string): string {
   const goodScore = toNumArr(good).reduce(
-    (acc, curr, i) => acc + goodStats[i] * curr,
+    (acc, curr, i) => acc + (goodStats[i] ?? 0) * curr,
     0
   );
   const evilScore = toNumArr(evil).reduce(
-    (acc, curr, i) => acc + evilStats[i] * curr,
+    (acc, curr, i) => acc + (evilStats[i] ?? 0) * curr,
     0
   );
 

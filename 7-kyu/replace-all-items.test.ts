@@ -1,6 +1,6 @@
 import { replaceAll } from './replace-all-items';
 
-const fixtures = [
+const fixtures: [number[], number, number, number[]][] = [
   [[], 1, 2, []],
   [[1, 2, 2], 1, 2, [2, 2, 2]]
 ];

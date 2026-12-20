@@ -1,6 +1,6 @@
 import { longestPalindrome } from './longest-palindrome';
 
-const fixtures = [
+const fixtures: [string, number][] = [
   ['a', 1],
   ['aa', 2],
   ['baa', 2],

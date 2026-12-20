@@ -1,4 +1,5 @@
 import { alphabetArr } from '../@@utils/alphabet';
+import { assertIsDefined } from '../@@utils/assertions';
 
 export function triangle(row: string): string {
   let letters = row.split('');
@@ -12,7 +13,9 @@ export function triangle(row: string): string {
         .map((o) => alphabetArr.indexOf(o) + 1)
         .reduce((acc, curr) => acc + curr, 0);
 
-      next.push(alphabetArr[(sum - 1) % alphabetArr.length]!);
+      const letter = alphabetArr[(sum - 1) % alphabetArr.length];
+      assertIsDefined(letter);
+      next.push(letter);
     }
 
     letters = [...next];

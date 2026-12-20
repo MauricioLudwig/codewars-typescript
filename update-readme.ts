@@ -7,7 +7,7 @@ export type TGroup = {
   count: number;
 };
 
-export const filePattern = /^([a-z0-9-])+\.(t|j)s$/;
+export const filePattern = /^([a-z0-9-])+\.ts$/;
 
 export const getKatasByKyu = async (kyu: number): Promise<number> => {
   const directory = `${kyu}-kyu`;
@@ -63,7 +63,7 @@ export const updateReadme = async (): Promise<void> => {
     await fsAsync.writeFile('README.md', output);
   } catch (err) {
     console.error(err);
-    throw new Error(`Unable to update readme.`);
+    throw new Error(`Unable to update readme.`, { cause: err });
   }
 };
 

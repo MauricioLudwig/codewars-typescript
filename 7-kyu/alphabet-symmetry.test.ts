@@ -11,7 +11,7 @@ describe('test suites for alphabet-symmetry kata', () => {
 
   test('should return [6, 5, 7]', () => {
     expect(solve(['IAMDEFANDJKL', 'thedefgh', 'xyzDEFghijabc'])).toEqual([
-      6, 5, 7,
+      6, 5, 7
     ]);
   });
 

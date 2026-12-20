@@ -1,7 +1,6 @@
 export const humanReadable = (seconds: number): string => {
   let h = 0,
     m = 0,
-    s = 0,
     currentSeconds = seconds;
 
   for (let i = 99; i > 0; i--) {
@@ -20,7 +19,7 @@ export const humanReadable = (seconds: number): string => {
     }
   }
 
-  s = currentSeconds;
+  const s = currentSeconds;
 
   return [h, m, s].map((o) => (o < 10 ? `0${o}` : o)).join(':');
 };

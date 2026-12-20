@@ -7,7 +7,7 @@ const maze: number[][] = [
   [0, 0, 1, 0, 0, 0, 1],
   [1, 0, 1, 0, 1, 0, 1],
   [1, 0, 0, 0, 0, 0, 1],
-  [1, 2, 1, 0, 1, 0, 1],
+  [1, 2, 1, 0, 1, 0, 1]
 ];
 
 describe('test suites for mazeRunner kata', () => {
@@ -16,11 +16,11 @@ describe('test suites for mazeRunner kata', () => {
       [['N', 'N', 'N', 'N', 'N', 'E', 'E', 'E', 'E', 'E'], 'Finish'],
       [
         ['N', 'N', 'N', 'N', 'N', 'E', 'E', 'S', 'S', 'E', 'E', 'N', 'N', 'E'],
-        'Finish',
+        'Finish'
       ],
       [['N', 'N', 'N', 'N', 'N', 'E', 'E', 'E', 'E', 'E', 'W', 'W'], 'Finish'],
       [['N', 'N', 'N', 'W', 'W'], 'Dead'],
-      [['N', 'E', 'E', 'E', 'E'], 'Lost'],
+      [['N', 'E', 'E', 'E', 'E'], 'Lost']
     ];
 
     fixtures.forEach(([n1, n2]) => {

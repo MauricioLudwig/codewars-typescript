@@ -5,7 +5,7 @@ test('should correctly determine boolean value', () => {
     [1, 4, true],
     [2, 2, false],
     [0, 1, true],
-    [0, 0, false],
+    [0, 0, false]
   ];
 
   fixtures.forEach(([n1, n2, r]) => {

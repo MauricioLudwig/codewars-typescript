@@ -11,7 +11,7 @@ test('should correctly return the last survivor of the josephus problem', () => 
     [[2, 300], 1],
     [[5, 300], 1],
     [[7, 300], 7],
-    [[300, 300], 265],
+    [[300, 300], 265]
   ];
 
   fixtures.forEach(([n1, n2]) => {

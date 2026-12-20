@@ -10,20 +10,20 @@ describe('test suites for josephus permutation', () => {
     const fixtures: TFixture<number>[] = [
       {
         input: [[1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 1],
-        output: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+        output: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
       },
       {
         input: [[1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 2],
-        output: [2, 4, 6, 8, 10, 3, 7, 1, 9, 5],
+        output: [2, 4, 6, 8, 10, 3, 7, 1, 9, 5]
       },
       {
         input: [[1, 2, 3, 4, 5, 6, 7], 3],
-        output: [3, 6, 2, 7, 5, 1, 4],
+        output: [3, 6, 2, 7, 5, 1, 4]
       },
       {
         input: [[], 3],
-        output: [],
-      },
+        output: []
+      }
     ];
 
     fixtures.forEach(({ input, output }) => {
@@ -36,8 +36,8 @@ describe('test suites for josephus permutation', () => {
     const fixtures: TFixture<string>[] = [
       {
         input: [['C', 'o', 'd', 'e', 'W', 'a', 'r', 's'], 4],
-        output: ['e', 's', 'W', 'o', 'C', 'd', 'r', 'a'],
-      },
+        output: ['e', 's', 'W', 'o', 'C', 'd', 'r', 'a']
+      }
     ];
 
     fixtures.forEach(({ input, output }) => {

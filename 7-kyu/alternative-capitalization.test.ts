@@ -8,10 +8,7 @@ describe('test suites for capitalize kata', () => {
       ['abracadabra', ['AbRaCaDaBrA', 'aBrAcAdAbRa']],
       ['codewarriors', ['CoDeWaRrIoRs', 'cOdEwArRiOrS']],
       ['indexinglessons', ['InDeXiNgLeSsOnS', 'iNdExInGlEsSoNs']],
-      [
-        'codingisafunactivity',
-        ['CoDiNgIsAfUnAcTiViTy', 'cOdInGiSaFuNaCtIvItY'],
-      ],
+      ['codingisafunactivity', ['CoDiNgIsAfUnAcTiViTy', 'cOdInGiSaFuNaCtIvItY']]
     ];
 
     fixtures.forEach(([n1, n2]) => {

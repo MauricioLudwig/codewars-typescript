@@ -2,11 +2,11 @@ import fs from 'fs';
 import fsAsync from 'fs/promises';
 import { filePattern, getVars, getKatasByKyu, TGroup } from './update-readme';
 
-jest.mock('fs');
-jest.mock('fs/promises');
+vi.mock('fs');
+vi.mock('fs/promises');
 
-const mockedFs = jest.mocked(fs);
-const mockedPromisesFs = jest.mocked(fsAsync);
+const mockedFs = vi.mocked(fs);
+const mockedPromisesFs = vi.mocked(fsAsync);
 
 describe('test suites for update-readme', () => {
   describe('test suites for filePattern', () => {
@@ -42,8 +42,8 @@ describe('test suites for update-readme', () => {
       ];
 
       mockedFs.existsSync.mockReturnValueOnce(true);
-      mockedPromisesFs.readdir.mockReturnValueOnce(
-        new Promise((res) => res(fileNames as unknown as Array<fs.Dirent>))
+      mockedPromisesFs.readdir.mockResolvedValueOnce(
+        fileNames as unknown as Awaited<ReturnType<typeof fsAsync.readdir>>
       );
 
       const response = await getKatasByKyu(kyu);

@@ -12,7 +12,7 @@ describe('test suites for highest-scoring-word kata', () => {
       ['b aa', 'b'],
       ['bb d', 'bb'],
       ['d bb', 'd'],
-      ['aaa b', 'aaa'],
+      ['aaa b', 'aaa']
     ];
 
     fixtures.forEach(([n1, n2]) => {

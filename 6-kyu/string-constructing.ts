@@ -1,6 +1,6 @@
-export function stringConstructing(a, s) {
+export function stringConstructing(a: string, s: string): number {
   const appendStr = a.split('');
-  const currentStr = [];
+  const currentStr: string[] = [];
   const finalStr = s.split('');
   let iteration = 0;
 

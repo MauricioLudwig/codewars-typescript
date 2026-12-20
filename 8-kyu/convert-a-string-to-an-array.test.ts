@@ -13,7 +13,7 @@ describe('test suites for string-to-array kata', () => {
       'they',
       'are',
       'my',
-      'favorite',
+      'favorite'
     ]);
   });
 });

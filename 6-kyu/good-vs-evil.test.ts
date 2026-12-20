@@ -1,6 +1,6 @@
 import { goodVsEvil } from './good-vs-evil';
 
-const fixtures = [
+const fixtures: [string, string, string][] = [
   [
     'Battle Result: Evil eradicates all trace of Good',
     '1 1 1 1 1 1',

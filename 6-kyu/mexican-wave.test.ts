@@ -16,9 +16,9 @@ describe('test suites for wave kata', () => {
           'codeWars',
           'codewArs',
           'codewaRs',
-          'codewarS',
-        ],
-      ],
+          'codewarS'
+        ]
+      ]
     ];
 
     fixtures.forEach(([n1, n2]) => {
@@ -46,9 +46,9 @@ describe('test suites for wave kata', () => {
           'two wOrds',
           'two woRds',
           'two worDs',
-          'two wordS',
-        ],
-      ],
+          'two wordS'
+        ]
+      ]
     ];
 
     fixtures.forEach(([n1, n2]) => {

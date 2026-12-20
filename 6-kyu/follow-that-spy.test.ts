@@ -7,7 +7,7 @@ describe('test suites for findRoutes kata', () => {
         ['MNL', 'TAG'],
         ['CEB', 'TAC'],
         ['TAG', 'CEB'],
-        ['TAC', 'BOR'],
+        ['TAC', 'BOR']
       ])
     ).toBe('MNL, TAG, CEB, TAC, BOR');
   });
@@ -17,7 +17,7 @@ describe('test suites for findRoutes kata', () => {
       findRoutes([
         ['UK', 'GER'],
         ['GER', 'BEL'],
-        ['BEL', 'CAN'],
+        ['BEL', 'CAN']
       ])
     ).toBe('UK, GER, BEL, CAN');
   });
@@ -29,7 +29,7 @@ describe('test suites for findRoutes kata', () => {
         ['Halifax', 'Montreal'],
         ['Montreal', 'Toronto'],
         ['Toronto', 'Chicago'],
-        ['Winnipeg', 'Seattle'],
+        ['Winnipeg', 'Seattle']
       ])
     ).toBe('Halifax, Montreal, Toronto, Chicago, Winnipeg, Seattle');
   });
@@ -45,7 +45,7 @@ describe('test suites for findRoutes kata', () => {
         ['Amsterdam', 'Hull'],
         ['Hull', 'Vancouver'],
         ['Vancouver', 'Agra'],
-        ['Tokyo', 'Manila'],
+        ['Tokyo', 'Manila']
       ])
     ).toBe(
       'Seoul, Ljubljana, Wroclaw, Nashville, Amsterdam, Hull, Vancouver, Agra, Tokyo, Manila'
@@ -59,7 +59,7 @@ describe('test suites for findRoutes kata', () => {
         ['Spokane', 'Toronto'],
         ['Winnipeg', 'Montreal'],
         ['Toronto', 'Calgary'],
-        ['Fargo', 'Winnipeg'],
+        ['Fargo', 'Winnipeg']
       ])
     ).toBe('Spokane, Toronto, Calgary, Fargo, Winnipeg, Montreal');
   });
@@ -71,7 +71,7 @@ describe('test suites for findRoutes kata', () => {
         ['USA', 'BRA'],
         ['JPN', 'PHL'],
         ['KSA', 'UAE'],
-        ['UAE', 'JPN'],
+        ['UAE', 'JPN']
       ])
     ).toBe('USA, BRA, KSA, UAE, JPN, PHL');
   });
@@ -103,7 +103,7 @@ describe('test suites for findRoutes kata', () => {
         ['Giporlos', 'Balangiga'],
         ['Lawaan', 'Salcedo'],
         ['Salcedo', 'Mercedes'],
-        ['Maslog', 'Arteche'],
+        ['Maslog', 'Arteche']
       ])
     ).toBe(
       'Jipapad, Maslog, Arteche, San Policarpo, Oras, Dolores, Can-avid, Taft, Sulat, San Julian, Borongan, Maydolong, Balangkayan, Llorente, Hernani, General MacArthur, Giporlos, Balangiga, Lawaan, Salcedo, Mercedes, Guiuan'

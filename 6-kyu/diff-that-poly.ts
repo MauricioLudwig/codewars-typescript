@@ -1,4 +1,4 @@
-export function diff(poly) {
+export function diff(poly: number[]): number[] {
   poly.pop();
   return poly
     .reverse()

@@ -32,7 +32,7 @@ describe('test suites for alphabet helper functions and constants', () => {
       w: 22,
       x: 23,
       y: 24,
-      z: 25,
+      z: 25
     });
   });
 
@@ -63,7 +63,7 @@ describe('test suites for alphabet helper functions and constants', () => {
       w: 27,
       x: 28,
       y: 29,
-      z: 30,
+      z: 30
     });
   });
 });

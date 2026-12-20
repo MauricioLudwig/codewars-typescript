@@ -14,7 +14,7 @@ describe('test suites for array-array-array kata', () => {
       [9, 3],
       [9, 3],
       [9, 3],
-      [9, 3],
+      [9, 3]
     ]);
   });
 
@@ -22,7 +22,7 @@ describe('test suites for array-array-array kata', () => {
     expect(explode(['a', 3])).toEqual([
       ['a', 3],
       ['a', 3],
-      ['a', 3],
+      ['a', 3]
     ]);
   });
 
@@ -33,7 +33,7 @@ describe('test suites for array-array-array kata', () => {
       [6, 'c'],
       [6, 'c'],
       [6, 'c'],
-      [6, 'c'],
+      [6, 'c']
     ]);
   });
 

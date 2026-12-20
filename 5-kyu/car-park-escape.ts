@@ -20,7 +20,7 @@ export const escape = (carpark: number[][]): string[] => {
 
   const directions: string[] = [];
 
-  for (let i = startingLevel; i < carpark.length; ) {
+  for (let i = startingLevel; i < carpark.length;) {
     const level = carpark[i];
     assertIsDefined(level);
     const staircase = findIndexByElement(level, 1);

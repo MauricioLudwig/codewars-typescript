@@ -1,6 +1,6 @@
 import { maxProduct } from './product-of-largest-pair';
 
-const fixtures = [
+const fixtures: [number, number[]][] = [
   [218842, [56, 335, 195, 443, 6, 494, 252]],
   [194740, [154, 428, 455, 346]],
   [

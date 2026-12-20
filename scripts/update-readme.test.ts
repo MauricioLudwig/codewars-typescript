@@ -1,6 +1,11 @@
 import fs from 'fs';
 import fsAsync from 'fs/promises';
-import { filePattern, getVars, getKatasByKyu, TGroup } from './update-readme';
+import {
+  filePattern,
+  getVars,
+  getKatasByKyu,
+  type TGroup
+} from './update-readme';
 
 vi.mock('fs');
 vi.mock('fs/promises');

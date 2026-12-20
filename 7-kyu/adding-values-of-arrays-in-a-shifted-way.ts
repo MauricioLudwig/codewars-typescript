@@ -2,7 +2,13 @@ export function addingShifted(
   arrayOfArrays: number[][],
   shift: number
 ): number[] {
-  const len = arrayOfArrays[0]!.length + (arrayOfArrays.length - 1) * shift;
+  const first = arrayOfArrays[0];
+
+  if (!first) {
+    return [];
+  }
+
+  const len = first.length + (arrayOfArrays.length - 1) * shift;
   const newArr: number[] = [];
 
   for (let i = 0; i < len; i++) {

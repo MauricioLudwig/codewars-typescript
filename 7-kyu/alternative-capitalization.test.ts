@@ -2,7 +2,7 @@ import { capitalize } from './alternative-capitalization';
 
 describe('test suites for capitalize kata', () => {
   test('should return array with correct capitalization', () => {
-    const fixtures: [string, Array<string>][] = [
+    const fixtures: [string, string[]][] = [
       ['abcdef', ['AbCdEf', 'aBcDeF']],
       ['codewars', ['CoDeWaRs', 'cOdEwArS']],
       ['abracadabra', ['AbRaCaDaBrA', 'aBrAcAdAbRa']],

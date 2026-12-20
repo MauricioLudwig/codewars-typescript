@@ -5,18 +5,16 @@ export const longestRepetition = (text: string): [string, number] => {
   let count = 0;
   let char = '';
 
-  for (let i = 0; i < text.length; i++) {
-    const el = text[i];
-
+  for (const el of text) {
     if (char === el) {
       count++;
     } else {
       if (count > maxCount) {
         maxCount = count;
-        maxCountChar = char ?? '';
+        maxCountChar = char;
       }
       count = 1;
-      char = el ?? '';
+      char = el;
     }
   }
 

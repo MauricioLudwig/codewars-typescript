@@ -1,6 +1,6 @@
 import { solution } from './string-ends-with';
 
-const fixtures: Array<[string, string, boolean]> = [
+const fixtures: [string, string, boolean][] = [
   ['abcde', 'cde', true],
   ['abcde', 'abc', false],
   ['abc', '', true]

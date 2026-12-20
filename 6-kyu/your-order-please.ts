@@ -5,24 +5,22 @@ export const order = (words: string): string => {
     return '';
   }
 
-  const items: Array<{ word: string; order: number }> = words
-    .split(' ')
-    .map((o) => {
-      const match = o.match(/(\d+)/);
+  const items: { word: string; order: number }[] = words.split(' ').map((o) => {
+    const match = o.match(/(\d+)/);
 
-      if (!match) {
-        throw new Error(`No match found.`);
-      }
+    if (!match) {
+      throw new Error(`No match found.`);
+    }
 
-      const [, s] = match;
-      assertIsDefined(s);
-      const digit = +s;
+    const [, s] = match;
+    assertIsDefined(s);
+    const digit = +s;
 
-      return {
-        word: o,
-        order: digit
-      };
-    });
+    return {
+      word: o,
+      order: digit
+    };
+  });
 
   const ordered = items.sort((a, b) => {
     const { order: orderA } = a;

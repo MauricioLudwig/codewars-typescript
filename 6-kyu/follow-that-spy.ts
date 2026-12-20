@@ -28,9 +28,7 @@ const findRoute = (
   routes: string[][],
   location: string
 ): [boolean, string, string] => {
-  for (let i = 0; i < routes.length; i++) {
-    const [a, b] = routes[i] ?? [];
-
+  for (const [a, b] of routes) {
     if (a === location) {
       assertIsDefined(b);
       return [true, a, b];

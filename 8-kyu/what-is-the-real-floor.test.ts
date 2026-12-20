@@ -1,6 +1,6 @@
 import { getRealFloor } from './what-is-the-real-floor';
 
-const fixtures: Array<[number, number]> = [
+const fixtures: [number, number][] = [
   [0, 1],
   [4, 5],
   [13, 15],

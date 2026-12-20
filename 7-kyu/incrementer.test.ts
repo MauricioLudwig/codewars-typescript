@@ -2,7 +2,7 @@ import { incrementer } from './incrementer';
 
 describe('test suites for incrementer', () => {
   test('should return array with incremented values', () => {
-    const fixtures: [Array<number>, Array<number>][] = [
+    const fixtures: [number[], number[]][] = [
       [
         [1, 2, 3],
         [2, 4, 6]

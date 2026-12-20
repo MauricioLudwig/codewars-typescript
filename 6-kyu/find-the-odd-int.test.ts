@@ -1,7 +1,7 @@
 import { findOdd } from './find-the-odd-int';
 
 test('should correctly return the number that occurs an odd number of times', () => {
-  const fixtures: [Array<number>, number][] = [
+  const fixtures: [number[], number][] = [
     [[20, 1, -1, 2, -2, 3, 3, 5, 5, 1, 2, 4, 20, 4, -1, -2, 5], 5],
     [[1, 1, 2, -2, 5, 2, 4, 4, -1, -2, 5], -1],
     [[20, 1, 1, 2, 2, 3, 3, 5, 5, 4, 20, 4, 5], 5],

@@ -20,7 +20,7 @@ export const getKatasByKyu = async (kyu: number): Promise<number> => {
   return files.filter((file) => filePattern.test(file)).length;
 };
 
-export const getVars = (katas: Array<TGroup>): [string, string, number] => {
+export const getVars = (katas: TGroup[]): [string, string, number] => {
   const KATAS_TABLE: string[] = [];
   const KATAS_PIE: string[] = [];
   let TOTAL = 0;
@@ -43,7 +43,7 @@ export const updateReadme = async (): Promise<void> => {
       .fill(0)
       .map((_, i) => i + 1);
 
-    const katas: Array<TGroup> = await Promise.all(
+    const katas: TGroup[] = await Promise.all(
       kyus.map(async (kyu) => ({
         kyu,
         count: await getKatasByKyu(kyu)

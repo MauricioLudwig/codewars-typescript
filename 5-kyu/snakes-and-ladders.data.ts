@@ -3,7 +3,7 @@ export type Tunnel = {
   to: number;
 };
 
-export const tunnels: Array<Tunnel> = [
+export const tunnels: Tunnel[] = [
   {
     from: 2,
     to: 38

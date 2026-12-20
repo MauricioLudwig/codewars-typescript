@@ -1,6 +1,6 @@
 import { arrayLeaders } from './array-leaders';
 
-const fixtures: [Array<number>, Array<number>][] = [
+const fixtures: [number[], number[]][] = [
   [[1, 2, 3, 4, 0], [4]],
   [
     [16, 17, 4, 3, 5, 2],

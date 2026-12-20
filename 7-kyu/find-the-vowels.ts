@@ -9,4 +9,4 @@ export const vowelIndices = (word: string): number[] =>
     }
 
     return acc;
-  }, [] as Array<number>);
+  }, [] as number[]);

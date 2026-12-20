@@ -12,7 +12,7 @@ const maze: number[][] = [
 
 describe('test suites for mazeRunner kata', () => {
   test('should return correct output when navigating the maze', () => {
-    const fixtures: [Array<string>, string][] = [
+    const fixtures: [string[], string][] = [
       [['N', 'N', 'N', 'N', 'N', 'E', 'E', 'E', 'E', 'E'], 'Finish'],
       [
         ['N', 'N', 'N', 'N', 'N', 'E', 'E', 'S', 'S', 'E', 'E', 'N', 'N', 'E'],

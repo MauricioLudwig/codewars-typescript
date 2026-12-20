@@ -1,6 +1,6 @@
 import { invert } from './invert-values';
 
-const fixtures: Array<[Array<number>, Array<number>]> = [
+const fixtures: [number[], number[]][] = [
   [
     [1, 2, 3, 4, 5],
     [-1, -2, -3, -4, -5]

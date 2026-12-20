@@ -1,4 +1,4 @@
-export function longestConsec(arr: Array<string>, k: number): string {
+export function longestConsec(arr: string[], k: number): string {
   if (k > arr.length || k <= 0) {
     return '';
   }

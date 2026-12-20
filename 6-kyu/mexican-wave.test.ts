@@ -1,6 +1,6 @@
 import { wave } from './mexican-wave';
 
-type TFixture = [string, Array<string>][];
+type TFixture = [string, string[]][];
 
 describe('test suites for wave kata', () => {
   test('should pass for single words', () => {

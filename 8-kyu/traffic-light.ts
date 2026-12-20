@@ -1,6 +1,6 @@
 import { assertIsDefined } from '../@@utils/assertions';
 
-const lights: ReadonlyArray<string> = ['green', 'yellow', 'red'];
+const lights: readonly string[] = ['green', 'yellow', 'red'];
 
 export function updateLight(current: string): string {
   const next = lights.indexOf(current) + 1;

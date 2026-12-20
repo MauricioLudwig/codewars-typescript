@@ -2,6 +2,7 @@
   "name": "codewars-typescript",
   "version": "1.0.0",
   "private": true,
+  "type": "module",
   "description": "TypeScript solutions and unit tests for Codewars katas",
   "engines": {
     "node": ">=26.0.0"

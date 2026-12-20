@@ -6,7 +6,7 @@ export function replaceAll<T>(
   replace: string | T
 ): string | (string | T)[] {
   const isString = typeof seq === 'string';
-  const arr = (isString ? seq.split('') : [...seq]) as Array<string | T>;
+  const arr = (isString ? seq.split('') : [...seq]) as (string | T)[];
   const replacedArr = arr.map((o) => (o === find ? replace : o));
   return isString ? replacedArr.join('') : replacedArr;
 }

@@ -58,7 +58,7 @@ describe('test suites for update-readme', () => {
 
   describe('test suites for getVars', () => {
     test('should return true', () => {
-      const prerequisite: Array<TGroup> = [
+      const prerequisite: TGroup[] = [
         {
           kyu: 6,
           count: 10

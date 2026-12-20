@@ -3,9 +3,7 @@ import { assertIsDefined } from '../@@utils/assertions';
 export const mazeRunner = (maze: number[][], directions: string[]): string => {
   let [y, x] = getStartingLocation(maze);
 
-  for (let i = 0; i < directions.length; i++) {
-    const direction = directions[i];
-
+  for (const direction of directions) {
     switch (direction) {
       case 'N':
         y--;

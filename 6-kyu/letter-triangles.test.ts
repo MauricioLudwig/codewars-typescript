@@ -1,6 +1,6 @@
 import { triangle } from './letter-triangles';
 
-const fixtures: Array<[string, string]> = [
+const fixtures: [string, string][] = [
   ['codewars', 'l'],
   ['triangle', 'd'],
   ['youhavechosentotranslatethiskata', 'a'],

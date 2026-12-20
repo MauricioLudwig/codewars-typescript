@@ -1,4 +1,4 @@
-const validItems: ReadonlyArray<string> = ['gravel', 'rock'];
+const validItems: readonly string[] = ['gravel', 'rock'];
 
 export function rakeGarden(garden: string): string {
   return garden

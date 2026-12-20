@@ -1,7 +1,7 @@
 import { nextId } from './smallest-unused-id';
 
 describe('test suites for nextId fn', () => {
-  const fixtures: [number, Array<number>][] = [
+  const fixtures: [number, number[]][] = [
     [4, [0, 1, 2, 3, 5]],
     [11, [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]],
     [

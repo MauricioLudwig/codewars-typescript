@@ -1,6 +1,6 @@
 import { longestConsec } from './consecutive-strings';
 
-const fixtures: Array<[string, Array<string>, number]> = [
+const fixtures: [string, string[], number][] = [
   ['abigailtheta', ['zone', 'abigail', 'theta', 'form', 'libe', 'zas'], 2],
   [
     'oocccffuucccjjjkkkjyyyeehh',

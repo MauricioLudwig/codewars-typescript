@@ -1,9 +1,5 @@
-import { assertIsDefined } from '../@@utils/assertions';
-
 export const findOdd = (xs: number[]): number => {
-  for (let i = 0; i < xs.length; i++) {
-    const item = xs[i];
-    assertIsDefined(item);
+  for (const item of xs) {
     const occurrences = xs.reduce((acc, curr) => {
       return acc + (curr === item ? 1 : 0);
     }, 0);

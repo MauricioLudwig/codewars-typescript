@@ -2,7 +2,7 @@ import { manhattanDistance } from './manhattan-distance';
 
 type TPoint = [number, number];
 
-const fixtures: Array<[TPoint, TPoint, number]> = [
+const fixtures: [TPoint, TPoint, number][] = [
   [[1, 1], [1, 1], 0],
   [[5, 4], [3, 2], 4],
   [[1, 1], [0, 3], 3]

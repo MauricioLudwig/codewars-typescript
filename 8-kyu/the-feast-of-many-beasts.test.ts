@@ -1,6 +1,6 @@
 import { feast } from './the-feast-of-many-beasts';
 
-const fixtures: Array<[boolean, string, string]> = [
+const fixtures: [boolean, string, string][] = [
   [true, 'great blue heron', 'garlic naan'],
   [true, 'chickadee', 'chocolate cake'],
   [false, 'brown bear', 'bear claw']

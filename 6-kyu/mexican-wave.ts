@@ -1,4 +1,4 @@
-export const wave = (str: string): Array<string> => {
+export const wave = (str: string): string[] => {
   if (str.length === 0) {
     return [];
   }

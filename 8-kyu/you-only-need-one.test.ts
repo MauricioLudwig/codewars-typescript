@@ -1,7 +1,7 @@
 import { check } from './you-only-need-one';
 
 describe('test suites for check fn', () => {
-  const fixtures: [boolean, Array<number | string>, number | string][] = [
+  const fixtures: [boolean, (number | string)[], number | string][] = [
     [true, [66, 101], 66],
     [true, [80, 117, 115, 104, 45, 85, 112, 115], 45],
     [true, ['t', 'e', 's', 't'], 'e'],

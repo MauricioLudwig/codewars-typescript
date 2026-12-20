@@ -7,7 +7,7 @@ type TName = {
 };
 
 export const meeting = (s: string): string => {
-  const names: Array<TName> = s
+  const names: TName[] = s
     .toUpperCase()
     .split(';')
     .map((name) => {

@@ -65,13 +65,11 @@ export class G964 {
     });
   }
 
-  static getCombinedOccurrences(s1: TGroup, s2: TGroup): Array<TFrequency> {
+  static getCombinedOccurrences(s1: TGroup, s2: TGroup): TFrequency[] {
     const frequencies: TFrequency[] = [];
     const keys = Object.keys(s1);
 
-    for (let i = 0; i < keys.length; i++) {
-      const key = keys[i];
-      assertIsDefined(key);
+    for (const key of keys) {
       const n1 = s1[key];
       assertIsDefined(n1);
       const n2 = s2[key] ?? 0;
@@ -143,7 +141,7 @@ export class G964 {
       .join('/');
   }
 
-  static includes<T>(s: Array<T>, value: T): boolean {
+  static includes<T>(s: T[], value: T): boolean {
     return s.indexOf(value) !== -1;
   }
 }

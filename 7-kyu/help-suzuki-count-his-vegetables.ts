@@ -1,4 +1,4 @@
-const vegetables: ReadonlyArray<string> = [
+const vegetables: readonly string[] = [
   'cabbage',
   'carrot',
   'celery',

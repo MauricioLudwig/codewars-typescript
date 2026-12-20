@@ -2,7 +2,7 @@ import { between } from './what-is-between';
 
 describe('test suites for what-is-between kata', () => {
   test('should return array of numbers for given range', () => {
-    const fixtures: [number, number, Array<number>][] = [
+    const fixtures: [number, number, number[]][] = [
       [1, 4, [1, 2, 3, 4]],
       [-2, 2, [-2, -1, 0, 1, 2]]
     ];

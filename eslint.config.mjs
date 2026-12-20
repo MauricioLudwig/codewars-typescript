@@ -8,6 +8,12 @@ export default defineConfig([
   globalIgnores(['node_modules/', 'coverage/', '_site/']),
   eslint.configs.recommended,
   tseslint.configs.recommended,
+  tseslint.configs.stylistic,
+  {
+    rules: {
+      '@typescript-eslint/consistent-type-definitions': ['error', 'type']
+    }
+  },
   {
     files: ['**/*.test.ts'],
     plugins: {

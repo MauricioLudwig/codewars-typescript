@@ -10,21 +10,21 @@ describe('test suites for reduceByRules kata', () => {
   const minRule: RuleFunction = (a, b) => Math.min(a, b);
   const maxRule: RuleFunction = (a, b) => Math.max(a, b);
 
-  const additionFixtures: [number, Array<number>][] = [
+  const additionFixtures: [number, number[]][] = [
     [6, [2, 2, 2]],
     [8, [2, 2, 2, 2]],
     [10, [2, 2, 2, 2, 2]],
     [12, [2, 2, 2, 2, 2, 2]]
   ];
 
-  const multiplicationFixtures: [number, Array<number>][] = [
+  const multiplicationFixtures: [number, number[]][] = [
     [2, [2, 2, 2]],
     [4, [2, 2, 2, 2]],
     [6, [2, 2, 2, 2, 2]],
     [4, [2, 2, 2, 2, 2, 2]]
   ];
 
-  const minMaxFixtures: [number, Array<number>][] = [
+  const minMaxFixtures: [number, number[]][] = [
     [3.3, [1.3, 20, 3.3]],
     [2.2, [4.1, 2.2, 2.1, 2.5]],
     [8.0, [8.0, 8.1, 4.1, 12.0, 2.0]],

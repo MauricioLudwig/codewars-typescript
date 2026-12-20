@@ -1,6 +1,6 @@
 import { checkExam } from './check-the-exam';
 
-const fixtures: [number, Array<string>, Array<string>][] = [
+const fixtures: [number, string[], string[]][] = [
   [6, ['a', 'a', 'b', 'b'], ['a', 'c', 'b', 'd']],
   [7, ['a', 'a', 'c', 'b'], ['a', 'a', 'b', '']],
   [16, ['a', 'a', 'b', 'c'], ['a', 'a', 'b', 'c']],

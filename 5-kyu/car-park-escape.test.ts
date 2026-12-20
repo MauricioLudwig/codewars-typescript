@@ -2,7 +2,7 @@ import { escape } from './car-park-escape';
 
 describe('test suites for car park escape kata', () => {
   test('should return correct path for escape', () => {
-    const fixtures: [number[][], Array<string>][] = [
+    const fixtures: [number[][], string[]][] = [
       [
         [
           [1, 0, 0, 0, 2],

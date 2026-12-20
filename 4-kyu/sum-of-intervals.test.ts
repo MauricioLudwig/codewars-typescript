@@ -1,7 +1,7 @@
 import { sumOfIntervals } from './sum-of-intervals';
 
 test('should correctly return correct intervals for test cases', () => {
-  const fixtures: [Array<[number, number]>, number][] = [
+  const fixtures: [[number, number][], number][] = [
     [[[1, 5]], 4],
     [
       [

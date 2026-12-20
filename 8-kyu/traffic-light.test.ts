@@ -1,6 +1,6 @@
 import { updateLight } from './traffic-light';
 
-const fixtures: Array<[string, string]> = [
+const fixtures: [string, string][] = [
   ['green', 'yellow'],
   ['yellow', 'red'],
   ['red', 'green']

@@ -53,7 +53,10 @@ describe('should test replaceNth fn', () => {
     ]
   ];
 
-  test.each(fixtures)('', (res, text, n, oldValue, newValue) => {
-    expect(replaceNth(text, n, oldValue, newValue)).toBe(res);
-  });
+  test.each(fixtures)(
+    'should return %s (case #%$)',
+    (res, text, n, oldValue, newValue) => {
+      expect(replaceNth(text, n, oldValue, newValue)).toBe(res);
+    }
+  );
 });

@@ -11,7 +11,7 @@
     "test:watch": "vitest",
     "test:coverage": "vitest run --coverage",
     "typecheck": "tsc --noEmit",
-    "update:readme": "tsx update-readme.ts run",
+    "update:readme": "tsx scripts/update-readme.ts run",
     "lint": "eslint . --max-warnings=0",
     "format": "prettier --write .",
     "format:check": "prettier --check ."
@@ -20,7 +20,11 @@
     "type": "git",
     "url": "git+https://github.com/MauricioLudwig/codewars-typescript.git"
   },
-  "keywords": ["codewars", "katas", "typescript"],
+  "keywords": [
+    "codewars",
+    "katas",
+    "typescript"
+  ],
   "author": "Mauricio Ludwig",
   "license": "ISC",
   "bugs": {
@@ -32,6 +36,7 @@
     "@types/mustache": "^4.1.2",
     "@types/node": "^26.6.12",
     "@vitest/coverage-v8": "^5.1.2",
+    "@vitest/eslint-plugin": "1.6.27",
     "eslint": "^10.17.0",
     "eslint-config-prettier": "^10.2.0",
     "mustache": "^4.2.0",

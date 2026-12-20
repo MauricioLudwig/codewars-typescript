@@ -3,6 +3,10 @@ name: Update README
 on:
   push:
     branches: [master]
+    paths:
+      - '[1-8]-kyu/**'
+      - '@@template/**'
+      - 'scripts/update-readme.ts'
   workflow_dispatch:
 
 permissions:

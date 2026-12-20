@@ -1,6 +1,6 @@
 import { meeting } from './meeting';
 
-test('test suites for meeting kata', () => {
+test('suites for meeting kata', () => {
   const fixtures: [string, string][] = [
     [
       'Alexis:Wahl;John:Bell;Victoria:Schwarz;Abba:Dorny;Grace:Meta;Ann:Arno;Madison:STAN;Alex:Cornwell;Lewis:Kern;Megan:Stan;Alex:Korn',

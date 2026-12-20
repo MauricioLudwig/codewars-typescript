@@ -7,7 +7,7 @@ export type TGroup = {
   count: number;
 };
 
-export const filePattern = /^([a-z0-9-])+\.ts$/;
+export const filePattern = /^[a-z0-9-]+\.ts$/;
 
 export const getKatasByKyu = async (kyu: number): Promise<number> => {
   const directory = `${kyu}-kyu`;

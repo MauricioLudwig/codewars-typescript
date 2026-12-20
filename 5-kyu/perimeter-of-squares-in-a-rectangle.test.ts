@@ -1,6 +1,6 @@
 import { G964 } from './perimeter-of-squares-in-a-rectangle';
 
-test('test suites for G964 kata', () => {
+test('suites for G964 kata', () => {
   const fixtures: [number, number][] = [
     [5, 80],
     [7, 216],

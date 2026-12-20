@@ -3,7 +3,7 @@ import { inArray } from './which-are-in';
 describe('test suites for which-are-in kata', () => {
   const a2 = ['lively', 'alive', 'harp', 'sharp', 'armstrong'];
 
-  test('should return ["arp", "live", "strong"]', () => {
+  test('should return ["arp", "live", "strong"] for sorted input', () => {
     expect(inArray(['arp', 'live', 'strong'], a2)).toEqual([
       'arp',
       'live',
@@ -15,7 +15,7 @@ describe('test suites for which-are-in kata', () => {
     expect(inArray(['xyz', 'live', 'strong'], a2)).toEqual(['live', 'strong']);
   });
 
-  test('should return ["arp", "live", "strong"]', () => {
+  test('should return ["arp", "live", "strong"] for unsorted input', () => {
     expect(inArray(['live', 'strong', 'arp'], a2)).toEqual([
       'arp',
       'live',
@@ -23,7 +23,7 @@ describe('test suites for which-are-in kata', () => {
     ]);
   });
 
-  test('should return ["arp", "live", "strong"]', () => {
+  test('should return ["arp", "live", "strong"] while filtering non-matches', () => {
     expect(inArray(['live', 'strong', 'lyal', 'lysh', 'arp'], a2)).toEqual([
       'arp',
       'live',

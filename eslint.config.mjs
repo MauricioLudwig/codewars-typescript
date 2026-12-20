@@ -1,4 +1,5 @@
 import eslint from '@eslint/js';
+import vitest from '@vitest/eslint-plugin';
 import { defineConfig, globalIgnores } from 'eslint/config';
 import eslintConfigPrettier from 'eslint-config-prettier/flat';
 import tseslint from 'typescript-eslint';
@@ -7,10 +8,14 @@ export default defineConfig([
   globalIgnores(['node_modules/', 'coverage/', '_site/']),
   eslint.configs.recommended,
   tseslint.configs.recommended,
-  eslintConfigPrettier,
   {
+    files: ['**/*.test.ts'],
+    plugins: {
+      vitest
+    },
     rules: {
-      'no-constant-condition': 'off'
+      ...vitest.configs.recommended.rules
     }
-  }
+  },
+  eslintConfigPrettier
 ]);

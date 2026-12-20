@@ -13,11 +13,11 @@ describe('test suites for bit-counting kata', () => {
     expect(countBits(7)).toBe(3);
   });
 
-  test('should return 2', () => {
+  test('should return 2 for 9', () => {
     expect(countBits(9)).toBe(2);
   });
 
-  test('should return 2', () => {
+  test('should return 2 for 10', () => {
     expect(countBits(10)).toBe(2);
   });
 });

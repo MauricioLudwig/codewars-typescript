@@ -39,7 +39,7 @@ describe('test suites for tribonacci kata', () => {
     ]);
   });
 
-  test('should work for [1, 1, 1]', () => {
+  test('should work for [1, 1, 1] with n = 1', () => {
     expect(tribonacci([1, 1, 1], 1)).toEqual([1]);
   });
 

@@ -1,6 +1,6 @@
 import { Kata } from './highest-and-lowest';
 
-test('test suites for highest-and-lowest kata', () => {
+test('suites for highest-and-lowest kata', () => {
   const fixtures: [string, string][] = [
     ['1 2 3 4 5', '5 1'],
     ['1 2 -3 4 5', '5 -3'],

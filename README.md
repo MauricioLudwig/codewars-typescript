@@ -42,6 +42,7 @@ npm run typecheck
 npm run lint
 npm run format
 npm run format:check
+npm run check
 npm run update:readme
 ```
 

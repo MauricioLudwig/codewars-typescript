@@ -13,9 +13,9 @@
 |4|2|
 |5|12|
 |6|43|
-|7|40|
+|7|41|
 |8|34|
-|All|132|
+|All|133|
 
 ```mermaid
 pie showData
@@ -24,7 +24,7 @@ pie showData
 	"Kyu 4": 2
 	"Kyu 5": 12
 	"Kyu 6": 43
-	"Kyu 7": 40
+	"Kyu 7": 41
 	"Kyu 8": 34
 ```
 

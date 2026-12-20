@@ -13,11 +13,12 @@
     "test:coverage": "vitest run --coverage",
     "typecheck": "tsc --noEmit",
     "new": "tsx scripts/new-kata.ts",
-    "update:readme": "tsx scripts/update-readme.ts run",
+    "stats": "tsx scripts/update-stats.ts",
+    "stats:check": "tsx scripts/update-stats.ts --check",
     "lint": "eslint . --max-warnings=0",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
-    "check": "npm run format:check && npm run lint && npm run typecheck && npm run test"
+    "check": "npm run format:check && npm run lint && npm run typecheck && npm run stats:check && npm run test"
   },
   "repository": {
     "type": "git",
@@ -36,13 +37,11 @@
   "homepage": "https://github.com/MauricioLudwig/codewars-typescript#readme",
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@types/mustache": "^4.1.2",
     "@types/node": "^26.6.12",
     "@vitest/coverage-v8": "^5.1.2",
     "@vitest/eslint-plugin": "1.6.27",
     "eslint": "^10.17.0",
     "eslint-config-prettier": "^10.2.0",
-    "mustache": "^4.2.0",
     "prettier": "^3.10.3",
     "tsx": "^4.23.16",
     "typescript": "~5.9.3",

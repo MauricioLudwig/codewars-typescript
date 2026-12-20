@@ -5,7 +5,7 @@ import eslintConfigPrettier from 'eslint-config-prettier/flat';
 import tseslint from 'typescript-eslint';
 
 export default defineConfig([
-  globalIgnores(['node_modules/', 'coverage/', '_site/']),
+  globalIgnores(['node_modules/', 'coverage/']),
   eslint.configs.recommended,
   tseslint.configs.recommended,
   tseslint.configs.stylistic,

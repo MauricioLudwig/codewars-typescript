@@ -5,28 +5,11 @@
 
 ![](https://www.codewars.com/users/MauricioLudwig/badges/large)
 
-| Kyu | Katas |
-| :-: | :-: |
-|1|0|
-|2|0|
-|3|1|
-|4|2|
-|5|12|
-|6|43|
-|7|41|
-|8|34|
-|All|133|
-
-```mermaid
-pie showData
-    title Katas per Kyu (0 omitted)
-	"Kyu 3": 1
-	"Kyu 4": 2
-	"Kyu 5": 12
-	"Kyu 6": 43
-	"Kyu 7": 41
-	"Kyu 8": 34
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/stats-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/stats-light.svg" />
+  <img alt="Codewars kata progress across 1 kyu to 8 kyu" src="./.github/assets/stats-light.svg" width="640" />
+</picture>
 
 This is my monorepo housing my solutions for the katas presented at [Codewars](https://www.codewars.com/). Below follows a succinct summary of the motivation for said repository as well as the goal aspired in solving these problems.
 
@@ -44,14 +27,14 @@ npm run format
 npm run format:check
 npm run check
 npm run new -- --kyu <1-8> --name "<kata name>"
-npm run update:readme
+npm run stats
+npm run stats:check
 ```
 
 GitHub Actions
 
 ```
 CI
-Update README
 ```
 
 Useful extensions (whilst using Visual Studio Code)

@@ -43,5 +43,8 @@ jobs:
       - name: Typecheck
         run: npm run typecheck
 
+      - name: Verify stats assets
+        run: npm run stats:check
+
       - name: Run tests with coverage
         run: npm run test:coverage

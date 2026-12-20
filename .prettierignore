@@ -1,6 +1,5 @@
 node_modules/
 coverage/
-_site/
 *.json
 *.md
-*.mustache
+

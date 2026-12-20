@@ -4,7 +4,7 @@ export default defineConfig({
   test: {
     globals: true,
     environment: 'node',
-    isolate: false,
+    isolate: true,
     include: ['**/*.test.ts'],
     coverage: {
       provider: 'v8',

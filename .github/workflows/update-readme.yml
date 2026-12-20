@@ -3,24 +3,44 @@ name: Update README
 on:
   push:
     branches: [master]
-  pull_request:
-    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-readme
+  cancel-in-progress: false
 
 jobs:
-  build:
+  update-readme:
+    name: Update README
     runs-on: ubuntu-latest
 
     steps:
-      - uses: actions/checkout@v3
-      - name: Use Node.js
-        uses: actions/setup-node@v3
-      - run: npm install
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Use Node.js 22.x
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22.x
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
       - name: Update README
         run: npm run update:readme
+
       - name: Commit and push update
         run: |
-          git config user.name Mauricio Ludwig
-          git config user.email mrdamiengallagher@gmail.com
+          if git diff --quiet README.md; then
+            echo "README.md is already up to date."
+            exit 0
+          fi
+          git config user.name "Mauricio Ludwig"
+          git config user.email "mrdamiengallagher@gmail.com"
           git add README.md
-          git commit -m "update readme" || exit 0
+          git commit -m "chore: update readme [skip ci]"
           git push

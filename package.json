@@ -1,8 +1,11 @@
 {
-  "name": "codewars",
+  "name": "codewars-typescript",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "private": true,
+  "description": "TypeScript solutions and unit tests for Codewars katas",
+  "engines": {
+    "node": ">=22.13.0"
+  },
   "scripts": {
     "test": "vitest run",
     "test:watch": "vitest",
@@ -15,15 +18,15 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/MauricioLudwig/codewars.git"
+    "url": "git+https://github.com/MauricioLudwig/codewars-typescript.git"
   },
-  "keywords": [],
+  "keywords": ["codewars", "katas", "typescript"],
   "author": "Mauricio Ludwig",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/MauricioLudwig/codewars/issues"
+    "url": "https://github.com/MauricioLudwig/codewars-typescript/issues"
   },
-  "homepage": "https://github.com/MauricioLudwig/codewars#readme",
+  "homepage": "https://github.com/MauricioLudwig/codewars-typescript#readme",
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@types/mustache": "^4.1.2",
@@ -31,13 +34,11 @@
     "@vitest/coverage-v8": "^5.1.2",
     "eslint": "^10.17.0",
     "eslint-config-prettier": "^10.2.0",
+    "mustache": "^4.2.0",
     "prettier": "^3.10.3",
     "tsx": "^4.23.16",
     "typescript": "~5.9.3",
     "typescript-eslint": "^8.76.0",
     "vitest": "^5.1.2"
-  },
-  "dependencies": {
-    "mustache": "^4.2.0"
   }
 }

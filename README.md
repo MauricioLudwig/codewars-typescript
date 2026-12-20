@@ -1,7 +1,6 @@
 # Codewars
 
-[![CI](https://github.com/MauricioLudwig/codewars/actions/workflows/ci.yml/badge.svg)](https://github.com/MauricioLudwig/codewars/actions/workflows/ci.yml)
-[![Linter](https://github.com/MauricioLudwig/codewars/actions/workflows/linter.yml/badge.svg)](https://github.com/MauricioLudwig/codewars/actions/workflows/linter.yml)
+[![CI](https://github.com/MauricioLudwig/codewars-typescript/actions/workflows/ci.yml/badge.svg)](https://github.com/MauricioLudwig/codewars-typescript/actions/workflows/ci.yml)
 [![code style: prettier](https://img.shields.io/badge/code_style-prettier-ff69b4.svg?style=flat-square)](https://github.com/prettier/prettier)
 
 ![](https://www.codewars.com/users/MauricioLudwig/badges/large)
@@ -38,21 +37,24 @@ Scripts
 ```
 npm run test
 npm run test:watch
-npm run update:readme
+npm run test:coverage
+npm run typecheck
 npm run lint
+npm run format
+npm run format:check
+npm run update:readme
 ```
 
-Github Actions
+GitHub Actions
 
 ```
 CI
-Lint Code Base
 Update README
 ```
 
 Useful extensions (whilst using Visual Studio Code)
-* [Jest Snippets](https://marketplace.visualstudio.com/items?itemName=andys8.jest-snippets)
-* [Jest Test Explorer](https://marketplace.visualstudio.com/items?itemName=kavod-io.vscode-jest-test-adapter)
+* [Vitest](https://marketplace.visualstudio.com/items?itemName=vitest.explorer)
+* [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
 * [Prettier - Code formatter](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
 
 ## Motivation
@@ -65,8 +67,4 @@ Additionally, the test files provide a cohesive code coverage which is then eval
 
 ### Practice & Elevation
 
-Not only do I get to practice (and repeat quite frequently) long established coding practices in TypeScript/JavaScript but the Katas allow, in certain instances, for me to learn something new, for instance the many utility types offered in TypeScript (some which may otherwise find little leverage in production applications).
-
-### Learn new languages
-
-My predisposition towards TypeScript has thus far not yielded much in favor of new languages although this is something I wish to explore at some point in the future.
+Not only do I get to practice (and repeat quite frequently) long established coding practices in TypeScript, but the katas allow, in certain instances, for me to learn something new—for instance the many utility types offered in TypeScript (some which may otherwise find little leverage in production applications).
